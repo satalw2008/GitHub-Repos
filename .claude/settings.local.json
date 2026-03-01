@@ -1,0 +1,8 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(python:*)",
+      "Bash(\"C:/Users/Kanish/anaconda3/python.exe\":*)"
+    ]
+  }
+}
